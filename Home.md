@@ -1,4 +1,9 @@
 Welcome to the KeyCopy_RECTO wiki!
+![](pic/kkr1.jpg)
+
 ### Простой копировщик домофонных ключей от RECTO.
 #### Портативный одноплатный SMD вариант с батарейным питанием.
 [Страница разработчика](http://kazus.ru/forums/showpost.php?p=402306&postcount=1).
+
+![](pic/kkr2.jpg)
+![](pic/kkr3.jpg)
