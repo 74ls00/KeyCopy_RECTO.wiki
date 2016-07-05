@@ -5,5 +5,7 @@ Welcome to the KeyCopy_RECTO wiki!
 #### Портативный одноплатный SMD вариант с батарейным питанием.
 [Страница разработчика](http://kazus.ru/forums/showpost.php?p=402306&postcount=1).
 
+![](https://github.com/74ls00/KeyCopy_RECTO/wiki/pic/kkr4.jpg)
+
 ![](https://github.com/74ls00/KeyCopy_RECTO/wiki/pic/kkr2.jpg)
 ![](https://github.com/74ls00/KeyCopy_RECTO/wiki/pic/kkr3.jpg)
